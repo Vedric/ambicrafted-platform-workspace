@@ -1,3 +1,5 @@
+![AmbiCrafted, AI for SRE investigations](.github/banner.svg)
+
 # Ambicrafted · Agentic workspace
 
 A local workstation platform for read-only SRE analysis. All incident data,
