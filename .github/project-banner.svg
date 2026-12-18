@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title">
+<title id="title">AmbiCrafted — Local AI for incident investigation</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0b101e"/><stop offset="1" stop-color="#092438"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.25" fill="#5eead4" opacity=".28"/></pattern>
+</defs>
+<rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+<rect x="735" width="450" height="280" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<path stroke="#5eead4" stroke-width="4" d="M60 59h38"/>
+<text x="114" y="65" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#5eead4">01   /   AI PLATFORM</text>
+<text x="56" y="151" font-size="74" font-weight="700" letter-spacing="-2" fill="#fafbff">AmbiCrafted</text>
+<text x="60" y="211" font-size="25" fill="#d0dbe8">Local AI for incident investigation</text>
+</g>
+<g transform="translate(963 140)" color="#5eead4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M-142 0h46l18-25 21 51 24-89 29 123 26-87 20 48 18-21h80"/><circle cx="-142" r="7" fill="currentColor"/><circle cx="140" r="7" fill="currentColor"/><circle r="82" stroke-dasharray="4 9"/><circle r="107" stroke-opacity=".4"/></g>
+</svg>
