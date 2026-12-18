@@ -51,6 +51,8 @@ A matching paragraph establishes where a recommendation came from. The operator 
 | Interface | React, FastAPI, SSE | Stream progress, review evidence and manage approvals through the authenticated control API. |
 | Telemetry | OpenTelemetry, Tempo, Prometheus, Grafana | Connect a trace to service health, request timing and dashboard metrics. |
 
+<a name="install"></a>
+
 ## Installation
 
 The reference host runs Ubuntu 24.04 amd64, including WSL2 with systemd. Check [host tools](docs/HOST-TOOLS.md) and [GPU and memory requirements](CLAUDE.md) first. Document extraction requires bubblewrap, libseccomp2 and Linux namespaces. Optional Neo4j memory requires an x86-64-v3 CPU.
@@ -90,7 +92,7 @@ uv run --locked --directory agents/sre-agent --extra graphe sre-agent-graph 'Pos
 
 | Graph exit code | Meaning | Next step |
 | --- | --- | --- |
-| `10` | Awaiting approval | Inspect the cited evidence. Use the printed resume command with its thread and checkpoint. |
+| `10` | Awaiting approval | Inspect the cited evidence. Prefix the printed resume command with `uv run --locked --directory agents/sre-agent --extra graphe` to use the project environment. Keep the thread and checkpoint arguments. |
 | `4` | Proposal declined | No diagnosis was delivered. Revisit the input or the source material. |
 
 ### Open the private console
