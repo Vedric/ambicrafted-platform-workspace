@@ -1,3 +1,5 @@
+![AmbiCrafted — Local AI for incident investigation](.github/project-banner.svg)
+
 # AmbiCrafted · AI for SRE investigations
 
 An alert says **“PostgreSQL: too many clients already.”** Which runbook applies? What evidence supports the diagnosis? AmbiCrafted lets an on-call engineer inspect the source passages before deciding whether to accept the proposed report.
